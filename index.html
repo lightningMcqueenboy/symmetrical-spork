@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Retro Arcade</title>
+  <style>
+    body {
+      background: black;
+      color: #00ffcc;
+      font-family: monospace;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3em;
+      text-shadow: 0 0 10px #00ffcc;
+    }
+
+    .game {
+      display: block;
+      margin: 20px;
+      padding: 15px;
+      border: 2px solid #00ffcc;
+      cursor: pointer;
+    }
+
+    .game:hover {
+      background: #00ffcc;
+      color: black;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>RETRO ARCADE</h1>
+
+  <div class="game" onclick="startGame('pong')">PONG</div>
+  <div class="game" onclick="startGame('snake')">SNAKE</div>
+  <div class="game" onclick="startGame('breakout')">BREAKOUT</div>
+  <div class="game" onclick="startGame('darts')">DARTS</div>
+  <div class="game" onclick="startGame('pool')">POOL</div>
+
+  <script>
+    function startGame(game) {
+      window.location.href = game + ".html";
+    }
+  </script>
+</body>
+</html>
